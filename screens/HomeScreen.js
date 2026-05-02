@@ -5,7 +5,7 @@ export default function HomeScreen({ navigation }) {
     <ScrollView style={styles.container}>
       <View style={styles.header}>
         <Text style={styles.greeting}>Boa tarde,</Text>
-        <Text style={styles.title}>Bem-vindo ao EcoHood</Text>
+        <Text style={styles.title}>Bem-vindo ao EcoHood App</Text>
 
         <View style={styles.cardImpact}>
           <Text style={styles.small}>SEU IMPACTO ESTE MÊS</Text>
